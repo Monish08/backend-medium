@@ -1,0 +1,13 @@
+name = "backend"
+main = "src/index.ts"
+compatibility_date = "2025-10-28"
+
+[vars]
+DATABASE_URL="prisma://accelerate.prisma-data.net/?api_key=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJqd3RfaWQiOjEsInNlY3VyZV9rZXkiOiJza19VU3RZUkJXZzhDMTFfTXJfWVdUcVEiLCJhcGlfa2V5IjoiMDFLOE43SlZSUlNZUlNNRFRSS1A4SFJDUjUiLCJ0ZW5hbnRfaWQiOiJlNWJjODE3N2UwODc5ZDIxZjEzNzYzZGQ5MjhiZTEwM2I4ODA2ZmY4OWMwOTAzOGNlMWM2NDA0ZThmNjg3Y2E0IiwiaW50ZXJuYWxfc2VjcmV0IjoiZDg3Y2RiZGQtMDljMi00MDgwLWE2ZTctMWMzMDhhODkyMTFkIn0.OT7-EZYl2FPf5LWptEvFMr3DZRcCp7zJuu-0KJ4WEaE"
+JWT_SECRET="MONISH08"
+# Optional (if you use routes)
+# route = { pattern = "example.org/*", zone_name = "example.org" }
+
+# kv_namespaces = [
+#   { binding = "<MY_NAMESPACE>", id = "<KV_ID>" }
+# ]
